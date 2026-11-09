@@ -13,7 +13,16 @@
 
 function main(config) {
   // 统一 TUN MTU，保留客户端已有的其他 TUN 设置。
-  config.tun = { ...config.tun, mtu: 1492 };
+  config.tun = {
+    ...config.tun,
+    mtu: 1492,
+    "route-exclude-address": [
+      ...new Set([
+        ...(config.tun?.["route-exclude-address"] ?? []),
+        "10.89.133.0/24",
+      ]),
+    ],
+  };
 
   // ----------------------------------------------------------
   // 1. 获取机场节点
