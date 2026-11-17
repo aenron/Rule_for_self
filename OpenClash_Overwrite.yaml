@@ -518,6 +518,8 @@ rules!:
 - RULE-SET,ChinaIP,🎯 全球直连,no-resolve
 - MATCH,🐟 漏网之鱼
 dns:
+  fake-ip-filter+:
+  - '+.tailscale.com'
   nameserver-policy:
     rule-set:CustomProxyDomain:
     - https://cloudflare-dns.com/dns-query

@@ -553,6 +553,7 @@ config['rules'] = [
 # OpenClash-generated DNS keys, including every oc-* provider reference.
 # -----------------------------------------------------------------------------
 dns = config['dns'].is_a?(Hash) ? config['dns'] : {}
+dns['fake-ip-filter'] = Array(dns['fake-ip-filter']) | ['+.tailscale.com']
 domestic_dns = [
   '223.5.5.5',
   '119.29.29.29'

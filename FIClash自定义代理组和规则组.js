@@ -630,6 +630,7 @@ const oldFakeIpFilter = Array.isArray(config.dns["fake-ip-filter"])
   : [];
 
 const extraFakeIpFilter = [
+  "+.tailscale.com",
   "eastcom-sw.com",
   "*.eastcom-sw.com",
   // WPS 云文档使用真实 IP，避免 Fake-IP 导致文档持续加载。
