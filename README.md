@@ -6,7 +6,8 @@
 
 | 客户端 | 文件 | 作用 |
 | --- | --- | --- |
-| FiClash | `FIClash自定义代理组和规则组.js` | 后处理脚本；重建代理组、规则集和 DNS 分流。 |
+| FlClash | `FIClash自定义代理组和规则组(实验).js` | 后处理脚本，包含实验节点组。 |
+| FlClash | `FIClash地区分组覆写(通用).js` | 后处理脚本，过滤实验节点和订阅提示，按地区分组。 |
 | OpenClash | `OpenClash_Overwrite.yaml` | 原生 `[YAML]` 覆写模块；保留 OpenClash 的 `oc-*` DNS 规则集。 |
 | Stash | `Full_only_self_use_Stash.stoverride` | 覆写配置；使用 MetaCubeX MRS 规则集。 |
 | Loon | `Full_only_self_use_Loon_pure.conf` | 远程主配置；机场订阅仅在 Loon 本地添加，不写入仓库。 |
