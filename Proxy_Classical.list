@@ -2,3 +2,5 @@
 # 此处保留不能表达为 domain/ipcidr YAML 的规则。
 DOMAIN-KEYWORD,themoviedb
 DOMAIN-KEYWORD,v2ex
+# Tailscale 官网及其余子域走代理，控制面和官方 DERP 交给后续直连规则。
+AND,((DOMAIN-SUFFIX,tailscale.com),(NOT,((OR,((DOMAIN,controlplane.tailscale.com),(DOMAIN-REGEX,^derp[0-9]+([a-z]+|-all)?\.tailscale\.com$))))))
