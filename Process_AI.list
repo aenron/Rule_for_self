@@ -1,0 +1,20 @@
+# Windows AI 客户端。Mihomo rule-provider 使用 behavior: classical 和 format: text。
+# 建议在局域网例外之后、普通域名规则之前引用 RULE-SET,AIProcess,🤖 AI 服务
+# 按进程名匹配全部连接，包括编辑器更新和扩展请求。通用运行时及浏览器不在此列。
+
+# 对话与多模型客户端
+PROCESS-NAME,ChatGPT.exe
+PROCESS-NAME,Claude.exe
+PROCESS-NAME,Perplexity.exe
+PROCESS-NAME,Cherry Studio.exe
+PROCESS-NAME,Chatbox.exe
+PROCESS-NAME,LM Studio.exe
+
+# 编程助手与 AI 编辑器
+# Mihomo 在 Windows 上忽略进程名大小写，Codex 桌面端与同名命令行共用一条。
+PROCESS-NAME,Codex.exe
+PROCESS-NAME,Cursor.exe
+PROCESS-NAME,Windsurf.exe
+PROCESS-NAME,Trae.exe
+PROCESS-NAME,Kiro.exe
+PROCESS-NAME,Antigravity.exe
