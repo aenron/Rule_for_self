@@ -6,9 +6,6 @@
 PROCESS-NAME,ChatGPT.exe
 PROCESS-NAME,Claude.exe
 PROCESS-NAME,Perplexity.exe
-PROCESS-NAME,Cherry Studio.exe
-PROCESS-NAME,Chatbox.exe
-PROCESS-NAME,LM Studio.exe
 
 # 编程助手与 AI 编辑器
 # Mihomo 在 Windows 上忽略进程名大小写，Codex 桌面端与同名命令行共用一条。
